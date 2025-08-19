@@ -1,0 +1,5 @@
+# requirements.txt
+streamlit>=1.33
+tensorflow>=2.9
+Pillow>=9.5
+numpy>=1.23
